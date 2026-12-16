@@ -31,7 +31,7 @@ After completing Python Fundamentals, you will be able to:
 
 This workshop does **not** cover the following:
 - Advanced DataFrame manipulation. This is covered in [Python Data Wrangling](https://github.com/dlab-berkeley/Python-Data-Wrangling).
-- Advanced Data visualization. This is covered [Python Data Visualization](https://github.com/dlab-berkeley/Python-Data-Visualization).
+- Advanced Data visualization. This is covered in [Python Data Visualization](https://github.com/dlab-berkeley/Python-Data-Visualization).
 
 ## Workshop Structure
 
